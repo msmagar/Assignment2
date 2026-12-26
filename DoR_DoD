@@ -1,0 +1,74 @@
+
+# Student Activity Management System
+
+## 1. Problem Statement
+
+A college wants to develop a Student Activity Management System
+to manage student registrations, college events, and student
+participation.
+
+The system will allow students to register, log in, view
+upcoming events, and participate in different activities.
+
+Administrators and faculty coordinators will manage events
+and monitor student activities.
+
+## 2. Stakeholders
+
+1. **Student:** Registers on the portal, logs in, views events,
+   and participates in activities.
+
+2. **Administrator (Admin):** Creates student accounts,
+   manages users, and approves event details.
+
+3. **Faculty Coordinator:** Monitors student activities
+   and supervises events.
+
+4. **Event Organizer:** Updates event schedules, manages
+   event information, and tracks participation.
+
+5. **System Tester / Management:** Validates the system,
+   checks functionality, and ensures proper management.
+
+## 3. User Stories (Product Backlog)
+
+- **US-1:** As a student, I want to register on the portal
+  so that I can access the system.
+
+- **US-2:** As a student, I want to log in securely
+  so that I can use my account.
+
+- **US-3:** As a student, I want to view upcoming events
+  so that I can choose activities.
+
+- **US-4:** As a student, I want to register for events
+  so that I can participate in activities.
+
+- **US-5:** As an admin, I want to add student details
+  so that student records can be maintained.
+
+- **US-6:** As an admin, I want to approve events
+  so that only authorized events are conducted.
+
+- **US-7:** As a faculty coordinator, I want to monitor
+  student participation so that activities can be managed.
+
+## 4. Project Objectives
+
+- Make student registration easy.
+- Manage college events efficiently.
+- Maintain student activity records.
+- Improve communication between students and faculty.
+- Reduce manual paperwork.
+
+## 5. Expected Outcome
+
+The system will provide an easy and organized way
+to manage student activities, event registrations,
+and participation records.
+
+## 6. Conclusion
+
+The Student Activity Management System will help
+colleges manage student activities efficiently
+through a centralized digital platform.
